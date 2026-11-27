@@ -1,5 +1,5 @@
 # customer_behavior_analysis
-Data Analysis project showcasing customer behavior analysis
+End-to-end Customer Shopping Behaviour Analysis using Python, SQL, and Power BI.
 
 ## Project Overview
 The objective of this project is to demonstrate an end-to-end data analytics workflow by transforming raw customer shopping data into meaningful business insights and actionable recommendations.
